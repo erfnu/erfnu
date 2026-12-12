@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="178" viewBox="0 0 900 178" role="img" aria-labelledby="title">
+<title id="title">Release checklist: observable, reversible, maintainable.</title>
+<rect x="1" y="1" width="898" height="176" rx="20" fill="#121619" stroke="#3b454d"/>
+<text x="38" y="48" fill="#bafc82" font-family="monospace" font-size="21" font-weight="700">PRE-FLIGHT / 03 CHECKS</text>
+<path d="M38 69H862M300 92v51M579 92v51" stroke="#39434a" fill="none"/>
+<g font-family="system-ui,sans-serif"><g fill="#bafc82" font-size="19"><text x="38" y="109">01</text><text x="328" y="109">02</text><text x="607" y="109">03</text></g><g fill="#f3f5f2" font-size="28" font-weight="650"><text x="38" y="143">Observable</text><text x="328" y="143">Reversible</text><text x="607" y="143">Maintainable</text></g></g>
+</svg>
