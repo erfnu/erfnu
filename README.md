@@ -1,19 +1,13 @@
-# Erfan Roozitalab
+<img src="./assets/day-two.svg" width="100%" alt="Erfan Roozitalab, @erfnu. Engineering for day two." />
 
-**Full-stack engineer · Software, automation & infrastructure**
+I’m a full-stack engineer. I build software and automations, then make sure the people who use them can trust them after launch.
 
-I build software people can rely on, and I stay involved after it ships. My work spans product development, applied AI, and running systems in production.
+## Build / Automate / Operate
 
-## What I do
+**Build** around how people actually work. **Automate** the repetitive parts and leave a clear path to a person. **Operate** with releases the next person can understand and roll back.
 
-- **Build:** Design interfaces, APIs, and data models around how people actually work.
-- **Automate:** Reduce repetitive work and make it clear when a person needs to take over.
-- **Operate:** Make releases observable, recoverable, and straightforward to maintain.
+<img src="./assets/release-checklist.svg" width="100%" alt="Release checklist: observable, reversible, maintainable." />
 
-## What I look for before shipping
+Can we tell what happened? Can we undo the change? Can someone else maintain it without guessing?
 
-1. Can someone tell what happened when something goes wrong?
-2. Can the team back out of a change without making things worse?
-3. Can the next person maintain it without guessing?
-
-I keep this profile focused on how I work. Project details and source code stay private.
+Project details and source code stay private.
