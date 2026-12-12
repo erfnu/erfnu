@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="title">
+<title id="title">Erfan Roozitalab. Engineering for day two.</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#363e44" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="898" height="268" rx="22" fill="#121619" stroke="#3b454d"/>
+<rect x="660" y="32" width="190" height="206" fill="url(#grid)" opacity=".72"/>
+<g fill="none" stroke="#bafc82" stroke-width="2.5"><path d="M680 181h36l48-48h56"/><path d="M680 85h36l48 48" opacity=".55"/><circle cx="680" cy="85" r="5" fill="#121619"/><circle cx="680" cy="181" r="5" fill="#121619"/><circle cx="764" cy="133" r="6" fill="#121619"/><circle cx="820" cy="133" r="6" fill="#bafc82"/></g>
+<rect x="48" y="43" width="28" height="4" rx="2" fill="#bafc82"/>
+<text x="48" y="84" font-family="monospace" font-size="21" font-weight="700" fill="#bafc82">ERFAN ROOZITALAB / @ERFNU</text>
+<text x="45" y="153" font-family="system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="-2" fill="#f3f5f2">Engineering for day two.</text>
+<text x="48" y="204" font-family="system-ui, sans-serif" font-size="23" fill="#b7c1c6">Software, automation, and the work after launch.</text>
+</svg>
