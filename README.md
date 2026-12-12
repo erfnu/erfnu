@@ -1,13 +1,15 @@
-<img src="./assets/day-two.svg" width="100%" alt="Erfan Roozitalab. Full-stack software, automation, and infrastructure." />
+# Erfan Roozitalab
 
-I build software for teams whose work keeps moving when something goes wrong. I work across interfaces, backend systems, automation, and the infrastructure that runs them.
+Full-stack engineering / applied AI / infrastructure
 
-### Engineering judgment
+I build business software and keep it running. I work on the parts that have to agree: the screen someone uses, the record it changes, and the services that keep both available.
 
-- **Model what actually happened.** A request and a completed action are different states. Make that distinction visible to both the person using the software and the person supporting it.
-- **Give automation a way to stop.** Define what it can do, what it needs to verify, and when it should hand off to a person.
-- **Plan recovery before release.** Decide what to monitor, how to narrow the rollout, and how to roll back before the change goes live.
+<details>
+<summary><strong>Notes from a design review</strong></summary>
 
-<img src="./assets/release-checklist.svg" width="100%" alt="From interface to operations: clear state, controlled automation, recoverable releases." />
+- **If the same request arrives twice, what changes?** Retrying after a timeout shouldn’t perform the action twice.
+- **When can the interface say “done”?** Once the system has recorded the outcome, not when it has merely accepted the request.
+- **What happens when an automation can’t verify the result?** It should hand off with enough context for someone to continue without starting over.
+- **Can we roll back the release without rolling back valid work?** An application rollback shouldn’t erase records created while the new version was live.
 
-Project details and source code stay private.
+</details>
