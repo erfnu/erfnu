@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" role="img" aria-labelledby="title"><title id="title">Dark modular GitHub profile preview for Erfan Roozitalab</title>
+<style>text{font-family:DejaVu Sans,sans-serif;fill:#edf3f7}.mono{font-family:DejaVu Sans Mono,monospace}.kicker{font-size:15px;letter-spacing:1.2px;font-weight:600}.teal{fill:#7ee4d7}.muted{fill:#9dabbc}.label{font-size:26px;font-weight:700}.body{font-size:19px;fill:#b5c3d0}.phase{font-size:18px;font-weight:650}</style>
+<rect width="1080" height="580" rx="12" fill="#0c1016"/><rect x="1" y="1" width="1078" height="578" rx="11" fill="none" stroke="#293442"/>
+<path d="M1 56h1078M38 193h1004" stroke="#293442"/>
+<g transform="translate(39 21)" fill="none" stroke="#7ee4d7" stroke-width="1.7"><rect x="0" y="0" width="21" height="15" rx="3"/><path d="m5 5 3 2.5L5 10m5 0h5"/></g>
+<text x="73" y="34" class="mono kicker muted">ERFNU / PROFILE</text>
+<text x="1042" y="34" text-anchor="end" class="mono kicker muted">ENGINEERING</text>
+<text x="38" y="123" font-size="54" font-weight="700" letter-spacing="-2">Erfan Roozitalab</text>
+<text x="41" y="159" class="body">I build business software and keep it running.</text>
+<g fill="none" stroke="#7ee4d7" stroke-width="1.5" opacity=".8"><path d="M865 136h47l49-41h81m-130 41 39 22h91"/><circle cx="865" cy="136" r="4" fill="#0c1016"/><circle cx="961" cy="95" r="4" fill="#0c1016"/><circle cx="1042" cy="95" r="4" fill="#7ee4d7"/><circle cx="1042" cy="158" r="4"/></g>
+<g transform="translate(38 223)"><rect width="324" height="170" rx="8" fill="#121821" stroke="#293442"/><text x="20" y="34" class="mono kicker teal">01 /</text><path d="M0 24h18V5h49v38H18V24m12-7h25m-25 12h16" transform="translate(224 22)" fill="none" stroke="#71dccf" stroke-opacity=".7" stroke-width="1.5"/><text x="20" y="89" class="label">Applications</text><text x="20" y="122" class="body">Interfaces, APIs,</text><text x="20" y="146" class="body">and data models</text></g><g transform="translate(378 223)"><rect width="324" height="170" rx="8" fill="#121821" stroke="#293442"/><text x="20" y="34" class="mono kicker teal">02 /</text><path d="M1 22h18m8 0h18m8 0h18M19 18v8m8-8v8m18-8v8m8-8v8m-4 0v15h22" transform="translate(224 22)" fill="none" stroke="#71dccf" stroke-opacity=".7" stroke-width="1.5"/><text x="20" y="89" class="label">Automation</text><text x="20" y="122" class="body">AI-assisted workflows</text><text x="20" y="146" class="body">with a human handoff</text></g><g transform="translate(718 223)"><rect width="324" height="170" rx="8" fill="#121821" stroke="#293442"/><text x="20" y="34" class="mono kicker teal">03 /</text><path d="M0 25h13l9-13 12 23 10-17 8 7h20M0 43h72" transform="translate(224 22)" fill="none" stroke="#71dccf" stroke-opacity=".7" stroke-width="1.5"/><text x="20" y="89" class="label">Operations</text><text x="20" y="122" class="body">Deployment, monitoring,</text><text x="20" y="146" class="body">and recovery</text></g>
+<rect x="38" y="410" width="1004" height="133" rx="8" fill="#101620" stroke="#293442"/>
+<text x="58" y="441" class="mono kicker teal">RELEASE CHECK</text>
+<text x="1022" y="441" text-anchor="end" class="mono kicker muted">DESIGN PRINCIPLE</text>
+<g stroke="#394857" fill="none"><path d="M67 478h914"/><path d="m970 473 11 5-11 5"/></g>
+<g fill="#7ee4d7"><circle cx="67" cy="478" r="4"/><circle cx="330" cy="478" r="4"/><circle cx="595" cy="478" r="4"/><circle cx="850" cy="478" r="4"/></g>
+<text x="58" y="514" class="phase">Validate inputs</text><text x="321" y="514" class="phase">Ship gradually</text><text x="586" y="514" class="phase">Watch for failure</text><text x="841" y="514" class="phase">Plan the rollback</text>
+</svg>
