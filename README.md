@@ -1,36 +1,35 @@
 # Erfan Roozitalab
 
-**Full-stack engineer building tools for the teams behind the counter, on the phone, and in the back office.**
+**Full-stack engineer · Business software, applied AI & infrastructure**
 
-I work across product, application code, and infrastructure. I’m most interested in the handoffs: what happens after a call ends, after a payment goes through, or when an automation needs a person to take over.
+I build the software teams use after the website has done its job: the tools that answer calls, move work through a clinic or shop, and make it clear what happened to an order or a payment. I work from the first screen through to the deployment and the systems that keep it running.
 
 ## What I build
 
-**Voice & CRM**  
-Connect phone systems to the tools staff already use, so a call can become a callback, an appointment request, or a record someone can pick up later.
+- **Clinic and business software.** CRM and ERP workflows for reception, scheduling, treatment plans, instalments, and payment reconciliation.
+- **Voice and applied AI.** FreePBX integrations, call-to-CRM workflows, and AI-assisted intake with clear handoffs to staff.
+- **Web and commerce.** Next.js and WordPress builds, WooCommerce integrations, and technical SEO. I care about what happens after someone lands on the page: can they find the right information, place an order, or make an enquiry?
+- **Production infrastructure.** Linux servers, reverse proxies, DNS, email, monitoring, and backups. I stay involved after launch.
 
-**Payments & operations**  
-Build ledgers, invoicing, and internal tools that make it easy to see what was billed, what came in, and what’s still outstanding.
+## Selected work
 
-**Applied AI & web platforms**  
-Build AI-assisted workflows and web portals with clear boundaries around what the software can do and when it should hand off to a person.
+- **Clinic operations platform** · A workflow connecting enquiries, appointments, treatment plans, and balances. The application code is private.
+- **[Stinwo](https://stinwo.com/en)** · A multilingual platform for exploring study, work, and residency options in Europe.
+- **[Pro Electric Group](https://proelectrik.com.au/)** · A Melbourne solar and battery website, with public service pages and quote intake.
+- **[Renik](https://renik.shop/)** · A WooCommerce catalogue for professional kitchen equipment, where I work on the storefront, product content, and technical SEO.
 
-## A workflow I care about
+## One detail that matters
 
 ```text
-Incoming call
-  -> Capture the request
-  -> Check availability
-  -> Confirm only after the appointment is saved
-  -> Otherwise, route to staff for follow-up
+Incoming call -> request captured -> availability checked
+  Appointment saved?  Yes -> confirm
+                      No  -> hand off to reception
 ```
 
-*An example of the kind of handoff I design.*
+A request and a booking are different records. The caller should always know which one they have.
 
-## How I ship
+## Tools I reach for
 
-- Keep sensitive changes traceable. Make payments and refunds easy to reconcile.
-- Test data-heavy workflows against a real database.
-- Roll out risky changes behind a feature flag and document how to turn them off.
+TypeScript · React · Next.js · Node.js · PostgreSQL · WordPress/WooCommerce · Linux · Nginx · FreePBX
 
-Client repositories are private. I’m happy to walk through an architecture or a workflow without sharing client code.
+I test workflows against real databases, keep sensitive changes traceable, and document how to roll back a release. Most of my application code lives in private repositories. The links above show work you can explore publicly.
