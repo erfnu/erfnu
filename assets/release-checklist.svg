@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="178" viewBox="0 0 900 178" role="img" aria-labelledby="title">
-<title id="title">Release checklist: observable, reversible, maintainable.</title>
-<rect x="1" y="1" width="898" height="176" rx="20" fill="#121619" stroke="#3b454d"/>
-<text x="38" y="48" fill="#bafc82" font-family="monospace" font-size="21" font-weight="700">PRE-FLIGHT / 03 CHECKS</text>
-<path d="M38 69H862M300 92v51M579 92v51" stroke="#39434a" fill="none"/>
-<g font-family="system-ui,sans-serif"><g fill="#bafc82" font-size="19"><text x="38" y="109">01</text><text x="328" y="109">02</text><text x="607" y="109">03</text></g><g fill="#f3f5f2" font-size="28" font-weight="650"><text x="38" y="143">Observable</text><text x="328" y="143">Reversible</text><text x="607" y="143">Maintainable</text></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="132" viewBox="0 0 800 132" role="img" aria-labelledby="title">
+<title id="title">From interface to operations: clear state, controlled automation, recoverable releases</title>
+<rect width="800" height="132" rx="8" fill="#191f1d"/>
+<path d="M24 49h752M265 67v44M527 67v44" stroke="#394540"/>
+<text x="24" y="32" fill="#a3e8cd" font-family="DejaVu Sans Mono,monospace" font-size="17">FROM INTERFACE TO OPERATIONS</text>
+<g font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#f3f5ef"><text x="24" y="94">Clear state</text><text x="285" y="94">Bounded automation</text><text x="547" y="94">Recoverable releases</text></g>
+<g fill="#a3e8cd"><circle cx="24" cy="114" r="2"/><circle cx="285" cy="114" r="2"/><circle cx="547" cy="114" r="2"/></g>
 </svg>
